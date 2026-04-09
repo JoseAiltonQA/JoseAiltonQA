@@ -48,6 +48,8 @@
 
 <img align="right" width="200" src="https://media.giphy.com/media/cgeEV2Lga6irm6Hjaf/giphy.gif" alt="QA Bug Hunter" />
 
+Profissional de tecnologia com experiência desde 2012 e atuação em **Qualidade de Software desde 2014**.
+
 Atuo na interseção entre **Quality Engineering**, **automação de testes**, **estratégia de qualidade**, **governança** e **excelência em entrega**.
 
 Meu foco está em construir práticas sustentáveis que elevem a maturidade do time, aumentem a rastreabilidade, apoiem a tomada de decisão baseada em risco e fortaleçam a confiança no ciclo de desenvolvimento.
